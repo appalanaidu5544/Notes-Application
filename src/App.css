@@ -1,0 +1,19 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background: #282c34;
+  padding: 20px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.H{
+  color: red;
+}
+.App-logo {
+  height: 40px;
+  margin-right: 10px;
+}

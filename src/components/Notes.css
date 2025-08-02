@@ -1,0 +1,54 @@
+.Notes-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.Notes-container h2 {
+  font-size: 1.6rem;
+  color: #333333;
+  margin-bottom: 24px;
+}
+
+.Notes-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 12px;
+  margin-bottom: 32px;
+}
+
+.Notes-form input,
+.Notes-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.Notes-form textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.Notes-form button {
+  align-self: start;
+  padding: 10px 16px;
+  background: #28a745;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.Notes-form button:hover {
+  background: #1e7e34;
+}
+
+.Notes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
